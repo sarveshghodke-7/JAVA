@@ -1,6 +1,7 @@
 public class strings {
     public static void main(String[] args){
-        //In Java, a String is a sequence of characters. It is a class in the java.lang package. Strings are immutable, which means that once a String object is created, it cannot be changed. Here are some common operations you can perform with Strings in Java:
+        //In Java, a String is a sequence of characters. It is a class in the java.lang package. Strings are immutable, which means that once a String 
+        // object is created, it cannot be changed. Here are some common operations you can perform with Strings in Java:
         /*  
         String Methods: 
         1. length(): Returns the length of the string.
